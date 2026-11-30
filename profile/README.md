@@ -1,6 +1,6 @@
 ## Matara
 
-Matara is a system for handing work to AI agents and keeping track of it. You describe a job as a Work Order, and Matara runs it on a Floor: a set of Stations where agent sessions do the work and report what they did. It is for developers and small teams who want agent work to be recorded, budgeted and reviewable.
+Matara is a system for handing work to AI agents and keeping track of it. You describe a job as a Work Order, and Matara runs it on a Floor: a set of Stations where agent sessions do the work and report what they did. It is for individuals and small teams who want agent work to be consistent, budgeted and reviewable.
 
 - Create Work Orders with a request, input files and a budget.
 - Organize work on Floors made of Stations, with Station Workers doing the tasks.
