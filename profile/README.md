@@ -8,7 +8,25 @@ Matara is a system for handing work to AI agents and keeping track of it. You de
 - Drive everything through a REST API at `/rest/v1` or the `matara` command line.
 - Run on your own machine with Docker.
 
-**Start with [Matara Community Edition](https://github.com/arig-si/matara-ce)**, the development environment for the Matara components and the place to begin.
+### Install and use Matara
+
+You need Docker and the `matara` command. The command downloads and runs everything else.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/arig-si/matara-cli/main/install.sh | sh
+matara docker up
+```
+
+Then follow the **[quickstart in Matara Community Edition](https://github.com/arig-si/matara-ce#quickstart)** to run your first Work Order on an example Floor.
+
+### Integrate with Matara
+
+- **REST API**: every Matara serves its OpenAPI document at `/rest/v1/openapi.json`. See [the APIs section](https://github.com/arig-si/matara#apis).
+- **Command line**: the [`matara` command](https://github.com/arig-si/matara-cli) works against a local Matara or any Matara you have a token for. Scripts and agents can use it too.
+
+### Develop Matara
+
+[Matara Community Edition](https://github.com/arig-si/matara-ce) is the development environment for Matara's open components, with the list of components and how to contribute. Pull requests are welcome, with a DCO sign-off.
 
 Status: early preview. Questions and ideas are welcome in [Discussions](https://github.com/arig-si/matara-ce/discussions).
 
