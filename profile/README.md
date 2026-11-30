@@ -4,8 +4,8 @@ Matara is a system for handing work to AI agents and keeping track of it. You de
 
 - Create Work Orders with a request, input files and a budget.
 - Organize work on Floors made of Stations, with Station Workers doing the tasks.
-- Follow each Work Order's history as it happens, over Server-Sent Events or a WebSocket.
-- Drive everything through a REST API (an MCP server is planned) or the `matara` command line. There is no web app.
+- Follow assignments, questions, spending and results on screens in the browser.
+- Drive everything through a REST API at `/rest/v1` or the `matara` command line.
 - Run on your own machine with Docker.
 
 **Start with [Matara Community Edition](https://github.com/arig-si/matara-ce)**, the development environment for the Matara components and the place to begin.
