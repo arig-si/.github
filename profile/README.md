@@ -17,12 +17,12 @@ curl -fsSL https://raw.githubusercontent.com/arig-si/matara-cli/main/install.sh 
 matara docker up
 ```
 
-Then follow the **[quickstart in Matara Community Edition](https://github.com/arig-si/matara-ce#quickstart)** to run your first Work Order on an example Floor.
+Then follow the **[quickstart](https://arig-si.github.io/getting-started/quickstart/)** to run your first Work Order on an example Floor. The guides are on the **[Matara website](https://arig-si.github.io)**.
 
 ### Integrate with Matara
 
-- **REST API**: every Matara serves its OpenAPI document at `/rest/v1/openapi.json`. See [the APIs section](https://github.com/arig-si/matara#apis).
-- **Command line**: the [`matara` command](https://github.com/arig-si/matara-cli) works against a local Matara or any Matara you have a token for. Scripts and agents can use it too.
+- **REST API**: every Matara serves its OpenAPI document at `/rest/v1/openapi.json`. See [REST API](https://arig-si.github.io/integrate/rest-api/).
+- **Command line**: the [`matara` command](https://arig-si.github.io/integrate/command-line/) works against a local Matara or any Matara you have a token for. Scripts and agents can use it too.
 
 ### Develop Matara
 
