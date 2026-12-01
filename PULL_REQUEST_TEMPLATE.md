@@ -6,4 +6,4 @@
 
 <!-- Commands run, tests added, manual checks. -->
 
-<!-- End with the Signed-off-by lines of this pull request's commits, one per person (see CONTRIBUTING.md). The dco check lists them if any are missing. -->
+- [ ] My commits are signed off (`git commit -s`)
