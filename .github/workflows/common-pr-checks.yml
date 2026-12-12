@@ -1,0 +1,27 @@
+name: Common PR checks
+
+on:
+  workflow_call:
+    inputs:
+      max-body-words:
+        type: number
+        default: 200
+
+permissions: {}
+
+jobs:
+  body:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check the PR body is at most ${{ inputs.max-body-words }} words
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+          MAX: ${{ inputs.max-body-words }}
+        run: |
+          set -eu
+          words=$(printf '%s' "$BODY" | wc -w | tr -d ' ')
+          if [ "$words" -gt "$MAX" ]; then
+            echo "::error::The PR body has $words words; keep it to $MAX. It becomes the squash commit message on main."
+            exit 1
+          fi
+          echo "The PR body has $words words (max $MAX)."
